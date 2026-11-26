@@ -5,7 +5,7 @@ export const domains = Object.freeze({
     expire_date: '3/1/2022',
     tld: '',
     sld_length: 9,
-    redirects: null,
+    redirects: '',
     reserved: false,
   },
   '3oq.org': {
@@ -14,7 +14,7 @@ export const domains = Object.freeze({
     expire_date: '3/1/2022',
     tld: 'org',
     sld_length: 3,
-    redirects: null,
+    redirects: '',
     reserved: false,
   },
   '7pz.net': {
@@ -23,7 +23,7 @@ export const domains = Object.freeze({
     expire_date: '7/28/2022',
     tld: 'net',
     sld_length: 3,
-    redirects: null,
+    redirects: '',
     reserved: false,
   },
   'activesweet.com': {
@@ -32,7 +32,7 @@ export const domains = Object.freeze({
     expire_date: '11/29/2022',
     tld: 'com',
     sld_length: 11,
-    redirects: null,
+    redirects: '',
     reserved: false,
   },
   'aft8.com': {
@@ -41,7 +41,7 @@ export const domains = Object.freeze({
     expire_date: '4/30/2022',
     tld: 'com',
     sld_length: 4,
-    redirects: null,
+    redirects: '',
     reserved: false,
   },
   'azoru.com': {
@@ -50,7 +50,7 @@ export const domains = Object.freeze({
     expire_date: '6/27/2022',
     tld: 'com',
     sld_length: 5,
-    redirects: null,
+    redirects: '',
     reserved: false,
   },
   'azufo.com': {
@@ -59,7 +59,7 @@ export const domains = Object.freeze({
     expire_date: '6/27/2022',
     tld: 'com',
     sld_length: 5,
-    redirects: null,
+    redirects: '',
     reserved: false,
   },
   'barilefamilytrucking.com': {
@@ -68,7 +68,7 @@ export const domains = Object.freeze({
     expire_date: '10/30/2022',
     tld: 'com',
     sld_length: 20,
-    redirects: null,
+    redirects: '',
     reserved: true,
   },
   'blacknoisemagazine.com': {
@@ -131,7 +131,7 @@ export const domains = Object.freeze({
     expire_date: '7/6/2022',
     tld: 'org',
     sld_length: 9,
-    redirects: null,
+    redirects: '',
     reserved: false,
   },
   'brandonrivers.net': {
@@ -140,7 +140,7 @@ export const domains = Object.freeze({
     expire_date: '6/4/2022',
     tld: 'net',
     sld_length: 13,
-    redirects: null,
+    redirects: '',
     reserved: true,
   },
   'breannahacia.com': {
@@ -158,7 +158,7 @@ export const domains = Object.freeze({
     expire_date: '1/6/2023',
     tld: 'net',
     sld_length: 4,
-    redirects: null,
+    redirects: '',
     reserved: false,
   },
   'c2cb.org': {
@@ -167,7 +167,7 @@ export const domains = Object.freeze({
     expire_date: '1/6/2023',
     tld: 'org',
     sld_length: 4,
-    redirects: null,
+    redirects: '',
     reserved: false,
   },
   'chacia.com': {
@@ -221,7 +221,7 @@ export const domains = Object.freeze({
     expire_date: '3/8/2022',
     tld: 'com',
     sld_length: 7,
-    redirects: null,
+    redirects: '',
     reserved: false,
   },
   'codedatabase.net': {
@@ -230,7 +230,7 @@ export const domains = Object.freeze({
     expire_date: '3/21/2022',
     tld: 'net',
     sld_length: 12,
-    redirects: null,
+    redirects: '',
     reserved: false,
   },
   'coderlife.net': {
@@ -239,7 +239,7 @@ export const domains = Object.freeze({
     expire_date: '12/5/2022',
     tld: 'net',
     sld_length: 9,
-    redirects: null,
+    redirects: '',
     reserved: false,
   },
   'completebrandsolution.com': {
@@ -248,7 +248,7 @@ export const domains = Object.freeze({
     expire_date: '4/14/2022',
     tld: 'com',
     sld_length: 21,
-    redirects: null,
+    redirects: '',
     reserved: false,
   },
   'completebrandsolutions.net': {
@@ -257,7 +257,7 @@ export const domains = Object.freeze({
     expire_date: '4/14/2022',
     tld: 'net',
     sld_length: 22,
-    redirects: null,
+    redirects: '',
     reserved: false,
   },
   'd7m.net': {
@@ -266,7 +266,7 @@ export const domains = Object.freeze({
     expire_date: '12/5/2022',
     tld: 'net',
     sld_length: 3,
-    redirects: null,
+    redirects: '',
     reserved: false,
   },
   'dbldrgn.com': {
@@ -275,7 +275,7 @@ export const domains = Object.freeze({
     expire_date: '3/24/2022',
     tld: 'com',
     sld_length: 7,
-    redirects: null,
+    redirects: '',
     reserved: false,
   },
   'disneywebdeveloper.com': {
@@ -284,7 +284,7 @@ export const domains = Object.freeze({
     expire_date: '4/11/2022',
     tld: 'com',
     sld_length: 18,
-    redirects: null,
+    redirects: '',
     reserved: false,
   },
   'disneywebdevelopment.com': {
@@ -293,7 +293,7 @@ export const domains = Object.freeze({
     expire_date: '4/8/2022',
     tld: 'com',
     sld_length: 20,
-    redirects: null,
+    redirects: '',
     reserved: false,
   },
   'dogdooty.org': {
@@ -302,7 +302,7 @@ export const domains = Object.freeze({
     expire_date: '9/6/2022',
     tld: 'org',
     sld_length: 8,
-    redirects: null,
+    redirects: '',
     reserved: false,
   },
   'domainsvault.com': {
@@ -311,7 +311,7 @@ export const domains = Object.freeze({
     expire_date: '9/29/2022',
     tld: 'com',
     sld_length: 12,
-    redirects: null,
+    redirects: '',
     reserved: false,
   },
   'doubledragon.io': {
@@ -320,7 +320,7 @@ export const domains = Object.freeze({
     expire_date: '3/24/2022',
     tld: 'io',
     sld_length: 12,
-    redirects: null,
+    redirects: '',
     reserved: false,
   },
   'emaps.org': {
@@ -329,7 +329,7 @@ export const domains = Object.freeze({
     expire_date: '1/13/2023',
     tld: 'org',
     sld_length: 5,
-    redirects: null,
+    redirects: '',
     reserved: false,
   },
   'fixescomputer.com': {
@@ -338,7 +338,7 @@ export const domains = Object.freeze({
     expire_date: '7/30/2022',
     tld: 'com',
     sld_length: 13,
-    redirects: null,
+    redirects: '',
     reserved: false,
   },
   'fixsync.com': {
@@ -347,7 +347,7 @@ export const domains = Object.freeze({
     expire_date: '10/19/2022',
     tld: 'com',
     sld_length: 7,
-    redirects: null,
+    redirects: '',
     reserved: false,
   },
   'fo76.net': {
@@ -356,7 +356,7 @@ export const domains = Object.freeze({
     expire_date: '7/25/2022',
     tld: 'net',
     sld_length: 4,
-    redirects: null,
+    redirects: '',
     reserved: false,
   },
   'fofog.com': {
@@ -365,7 +365,7 @@ export const domains = Object.freeze({
     expire_date: '12/22/2022',
     tld: 'com',
     sld_length: 5,
-    redirects: null,
+    redirects: '',
     reserved: false,
   },
   'friendshipcreations.net': {
@@ -374,7 +374,7 @@ export const domains = Object.freeze({
     expire_date: '11/16/2022',
     tld: 'net',
     sld_length: 19,
-    redirects: null,
+    redirects: '',
     reserved: false,
   },
   'fuckoffee.io': {
@@ -383,7 +383,7 @@ export const domains = Object.freeze({
     expire_date: '5/27/2022',
     tld: 'io',
     sld_length: 9,
-    redirects: null,
+    redirects: '',
     reserved: false,
   },
   'fucr.net': {
@@ -392,7 +392,7 @@ export const domains = Object.freeze({
     expire_date: '9/18/2022',
     tld: 'net',
     sld_length: 4,
-    redirects: null,
+    redirects: '',
     reserved: false,
   },
   'fucr.org': {
@@ -401,7 +401,7 @@ export const domains = Object.freeze({
     expire_date: '10/26/2022',
     tld: 'org',
     sld_length: 4,
-    redirects: null,
+    redirects: '',
     reserved: false,
   },
   'fuxco.com': {
@@ -410,7 +410,7 @@ export const domains = Object.freeze({
     expire_date: '9/28/2022',
     tld: 'com',
     sld_length: 5,
-    redirects: null,
+    redirects: '',
     reserved: false,
   },
   'fuxco.net': {
@@ -419,7 +419,7 @@ export const domains = Object.freeze({
     expire_date: '9/26/2022',
     tld: 'net',
     sld_length: 5,
-    redirects: null,
+    redirects: '',
     reserved: false,
   },
   'gamerepository.com': {
@@ -428,7 +428,7 @@ export const domains = Object.freeze({
     expire_date: '10/7/2022',
     tld: 'com',
     sld_length: 14,
-    redirects: null,
+    redirects: '',
     reserved: false,
   },
   'geekfinds.com': {
@@ -437,7 +437,7 @@ export const domains = Object.freeze({
     expire_date: '8/7/2022',
     tld: 'com',
     sld_length: 9,
-    redirects: null,
+    redirects: '',
     reserved: false,
   },
   'geekfinds.net': {
@@ -446,7 +446,7 @@ export const domains = Object.freeze({
     expire_date: '4/4/2022',
     tld: 'net',
     sld_length: 9,
-    redirects: null,
+    redirects: '',
     reserved: false,
   },
   'geekfinds.org': {
@@ -455,7 +455,7 @@ export const domains = Object.freeze({
     expire_date: '4/4/2022',
     tld: 'org',
     sld_length: 9,
-    redirects: null,
+    redirects: '',
     reserved: false,
   },
   'globalpctech.com': {
@@ -464,7 +464,7 @@ export const domains = Object.freeze({
     expire_date: '1/23/2023',
     tld: 'com',
     sld_length: 12,
-    redirects: null,
+    redirects: '',
     reserved: false,
   },
   'globalpctechs.com': {
@@ -473,7 +473,7 @@ export const domains = Object.freeze({
     expire_date: '6/23/2022',
     tld: 'com',
     sld_length: 13,
-    redirects: null,
+    redirects: '',
     reserved: false,
   },
   'googlegods.net': {
@@ -482,7 +482,7 @@ export const domains = Object.freeze({
     expire_date: '8/2/2022',
     tld: 'net',
     sld_length: 10,
-    redirects: null,
+    redirects: '',
     reserved: false,
   },
   'googlegods.org': {
@@ -491,7 +491,7 @@ export const domains = Object.freeze({
     expire_date: '8/2/2022',
     tld: 'org',
     sld_length: 10,
-    redirects: null,
+    redirects: '',
     reserved: false,
   },
   'googlewholesale.com': {
@@ -500,7 +500,7 @@ export const domains = Object.freeze({
     expire_date: '12/28/2022',
     tld: 'com',
     sld_length: 15,
-    redirects: null,
+    redirects: '',
     reserved: false,
   },
   'googlewholesale.net': {
@@ -509,7 +509,7 @@ export const domains = Object.freeze({
     expire_date: '12/28/2022',
     tld: 'net',
     sld_length: 15,
-    redirects: null,
+    redirects: '',
     reserved: false,
   },
   'graphiclog.com': {
@@ -518,7 +518,7 @@ export const domains = Object.freeze({
     expire_date: '12/2/2022',
     tld: 'com',
     sld_length: 10,
-    redirects: null,
+    redirects: '',
     reserved: false,
   },
   'greenlitct.com': {
@@ -527,7 +527,7 @@ export const domains = Object.freeze({
     expire_date: '9/4/2022',
     tld: 'com',
     sld_length: 10,
-    redirects: null,
+    redirects: '',
     reserved: true,
   },
   'greenlitct.net': {
@@ -536,7 +536,7 @@ export const domains = Object.freeze({
     expire_date: '9/4/2022',
     tld: 'net',
     sld_length: 10,
-    redirects: null,
+    redirects: '',
     reserved: true,
   },
   'greenlitct.org': {
@@ -545,7 +545,7 @@ export const domains = Object.freeze({
     expire_date: '9/4/2022',
     tld: 'org',
     sld_length: 10,
-    redirects: null,
+    redirects: '',
     reserved: true,
   },
   'grungers-corner.com': {
@@ -554,7 +554,7 @@ export const domains = Object.freeze({
     expire_date: '2/18/2022',
     tld: 'com',
     sld_length: 15,
-    redirects: null,
+    redirects: '',
     reserved: false,
   },
   'grungers-corner.net': {
@@ -563,7 +563,7 @@ export const domains = Object.freeze({
     expire_date: '2/18/2022',
     tld: 'net',
     sld_length: 15,
-    redirects: null,
+    redirects: '',
     reserved: false,
   },
   'grungers-corner.org': {
@@ -572,7 +572,7 @@ export const domains = Object.freeze({
     expire_date: '2/18/2022',
     tld: 'org',
     sld_length: 15,
-    redirects: null,
+    redirects: '',
     reserved: false,
   },
   'guru-online.com': {
@@ -581,7 +581,7 @@ export const domains = Object.freeze({
     expire_date: '8/13/2022',
     tld: 'com',
     sld_length: 11,
-    redirects: null,
+    redirects: '',
     reserved: false,
   },
   'hacia.net': {
@@ -590,7 +590,7 @@ export const domains = Object.freeze({
     expire_date: '3/31/2027',
     tld: 'net',
     sld_length: 5,
-    redirects: null,
+    redirects: '',
     reserved: false,
   },
   'hacia.us': {
@@ -608,7 +608,7 @@ export const domains = Object.freeze({
     expire_date: '11/4/2022',
     tld: 'com',
     sld_length: 13,
-    redirects: null,
+    redirects: '',
     reserved: false,
   },
   'homemoviegifts.com': {
@@ -617,7 +617,7 @@ export const domains = Object.freeze({
     expire_date: '5/2/2022',
     tld: 'com',
     sld_length: 14,
-    redirects: null,
+    redirects: '',
     reserved: false,
   },
   'i7o.net': {
@@ -626,7 +626,7 @@ export const domains = Object.freeze({
     expire_date: '6/10/2022',
     tld: 'net',
     sld_length: 3,
-    redirects: null,
+    redirects: '',
     reserved: false,
   },
   'iggr.org': {
@@ -635,7 +635,7 @@ export const domains = Object.freeze({
     expire_date: '10/29/2022',
     tld: 'org',
     sld_length: 4,
-    redirects: null,
+    redirects: '',
     reserved: false,
   },
   'ignre.com': {
@@ -644,7 +644,7 @@ export const domains = Object.freeze({
     expire_date: '11/19/2022',
     tld: 'com',
     sld_length: 5,
-    redirects: null,
+    redirects: '',
     reserved: false,
   },
   'indieintune.com': {
@@ -653,7 +653,7 @@ export const domains = Object.freeze({
     expire_date: '8/27/2022',
     tld: 'com',
     sld_length: 11,
-    redirects: null,
+    redirects: '',
     reserved: false,
   },
   'justmyfiles.net': {
@@ -662,7 +662,7 @@ export const domains = Object.freeze({
     expire_date: '9/4/2022',
     tld: 'net',
     sld_length: 11,
-    redirects: null,
+    redirects: '',
     reserved: false,
   },
   'kathyhacia.com': {
@@ -680,7 +680,7 @@ export const domains = Object.freeze({
     expire_date: '11/25/2022',
     tld: 'com',
     sld_length: 10,
-    redirects: null,
+    redirects: '',
     reserved: false,
   },
   'lazycritic.net': {
@@ -689,7 +689,7 @@ export const domains = Object.freeze({
     expire_date: '11/10/2022',
     tld: 'net',
     sld_length: 10,
-    redirects: null,
+    redirects: '',
     reserved: false,
   },
   'lazycritic.org': {
@@ -698,7 +698,7 @@ export const domains = Object.freeze({
     expire_date: '10/26/2022',
     tld: 'org',
     sld_length: 10,
-    redirects: null,
+    redirects: '',
     reserved: false,
   },
   'marcomariscal.com': {
@@ -707,7 +707,7 @@ export const domains = Object.freeze({
     expire_date: '1/27/2023',
     tld: 'com',
     sld_length: 13,
-    redirects: null,
+    redirects: '',
     reserved: false,
   },
   'mhern.com': {
@@ -716,7 +716,7 @@ export const domains = Object.freeze({
     expire_date: '2/27/2022',
     tld: 'com',
     sld_length: 5,
-    redirects: null,
+    redirects: '',
     reserved: false,
   },
   'monkeytooth.net': {
@@ -725,7 +725,7 @@ export const domains = Object.freeze({
     expire_date: '7/25/2022',
     tld: 'net',
     sld_length: 11,
-    redirects: null,
+    redirects: '',
     reserved: false,
   },
   'onlymoneyshots.com': {
@@ -734,7 +734,7 @@ export const domains = Object.freeze({
     expire_date: '9/18/2022',
     tld: 'com',
     sld_length: 14,
-    redirects: null,
+    redirects: '',
     reserved: false,
   },
   'opguy.com': {
@@ -743,7 +743,7 @@ export const domains = Object.freeze({
     expire_date: '9/5/2022',
     tld: 'com',
     sld_length: 5,
-    redirects: null,
+    redirects: '',
     reserved: false,
   },
   'otomp.com': {
@@ -752,7 +752,7 @@ export const domains = Object.freeze({
     expire_date: '11/12/2022',
     tld: 'com',
     sld_length: 5,
-    redirects: null,
+    redirects: '',
     reserved: false,
   },
   'playstationsupplies.com': {
@@ -761,7 +761,7 @@ export const domains = Object.freeze({
     expire_date: '12/3/2022',
     tld: 'com',
     sld_length: 19,
-    redirects: null,
+    redirects: '',
     reserved: false,
   },
   'poetryasylum.com': {
@@ -770,7 +770,7 @@ export const domains = Object.freeze({
     expire_date: '10/26/2022',
     tld: 'com',
     sld_length: 12,
-    redirects: null,
+    redirects: '',
     reserved: false,
   },
   'porkchopsandwhiches.com': {
@@ -779,7 +779,7 @@ export const domains = Object.freeze({
     expire_date: '10/13/2022',
     tld: 'com',
     sld_length: 19,
-    redirects: null,
+    redirects: '',
     reserved: false,
   },
   'pvte.net': {
@@ -788,7 +788,7 @@ export const domains = Object.freeze({
     expire_date: '12/26/2022',
     tld: 'net',
     sld_length: 4,
-    redirects: null,
+    redirects: '',
     reserved: false,
   },
   'reqtracker.net': {
@@ -797,7 +797,7 @@ export const domains = Object.freeze({
     expire_date: '8/12/2022',
     tld: 'net',
     sld_length: 10,
-    redirects: null,
+    redirects: '',
     reserved: false,
   },
   'reqtracker.org': {
@@ -806,7 +806,7 @@ export const domains = Object.freeze({
     expire_date: '8/12/2022',
     tld: 'org',
     sld_length: 10,
-    redirects: null,
+    redirects: '',
     reserved: false,
   },
   'santaexchange.net': {
@@ -815,7 +815,7 @@ export const domains = Object.freeze({
     expire_date: '12/18/2022',
     tld: 'net',
     sld_length: 13,
-    redirects: null,
+    redirects: '',
     reserved: false,
   },
   'santaexchange.org': {
@@ -824,7 +824,7 @@ export const domains = Object.freeze({
     expire_date: '12/18/2022',
     tld: 'org',
     sld_length: 13,
-    redirects: null,
+    redirects: '',
     reserved: false,
   },
   'securitydrone.com': {
@@ -833,7 +833,7 @@ export const domains = Object.freeze({
     expire_date: '10/4/2022',
     tld: 'com',
     sld_length: 13,
-    redirects: null,
+    redirects: '',
     reserved: false,
   },
   'seniorwebmaster.com': {
@@ -842,7 +842,7 @@ export const domains = Object.freeze({
     expire_date: '10/7/2022',
     tld: 'com',
     sld_length: 15,
-    redirects: null,
+    redirects: '',
     reserved: false,
   },
   'serverrepairs.net': {
@@ -851,7 +851,7 @@ export const domains = Object.freeze({
     expire_date: '9/26/2022',
     tld: 'net',
     sld_length: 13,
-    redirects: null,
+    redirects: '',
     reserved: false,
   },
   'sheboan.com': {
@@ -860,7 +860,7 @@ export const domains = Object.freeze({
     expire_date: '10/30/2022',
     tld: 'com',
     sld_length: 7,
-    redirects: null,
+    redirects: '',
     reserved: false,
   },
   'sjccoa.net': {
@@ -869,7 +869,7 @@ export const domains = Object.freeze({
     expire_date: '11/15/2022',
     tld: 'net',
     sld_length: 6,
-    redirects: null,
+    redirects: '',
     reserved: false,
   },
   'slapjs.com': {
@@ -878,7 +878,7 @@ export const domains = Object.freeze({
     expire_date: '3/29/2022',
     tld: 'com',
     sld_length: 6,
-    redirects: null,
+    redirects: '',
     reserved: false,
   },
   'sleepforever.net': {
@@ -887,7 +887,7 @@ export const domains = Object.freeze({
     expire_date: '3/21/2022',
     tld: 'net',
     sld_length: 12,
-    redirects: null,
+    redirects: '',
     reserved: false,
   },
   'squirreljs.com': {
@@ -896,7 +896,7 @@ export const domains = Object.freeze({
     expire_date: '12/6/2022',
     tld: 'com',
     sld_length: 10,
-    redirects: null,
+    redirects: '',
     reserved: false,
   },
   'squirreljs.net': {
@@ -905,7 +905,7 @@ export const domains = Object.freeze({
     expire_date: '12/6/2022',
     tld: 'net',
     sld_length: 10,
-    redirects: null,
+    redirects: '',
     reserved: false,
   },
   'squirreljs.org': {
@@ -914,7 +914,7 @@ export const domains = Object.freeze({
     expire_date: '12/6/2021',
     tld: 'org',
     sld_length: 10,
-    redirects: null,
+    redirects: '',
     reserved: false,
   },
   'squirrellyjs.com': {
@@ -923,7 +923,7 @@ export const domains = Object.freeze({
     expire_date: '6/23/2022',
     tld: 'com',
     sld_length: 12,
-    redirects: null,
+    redirects: '',
     reserved: false,
   },
   'squirrelyjs.com': {
@@ -932,7 +932,7 @@ export const domains = Object.freeze({
     expire_date: '3/29/2022',
     tld: 'com',
     sld_length: 11,
-    redirects: null,
+    redirects: '',
     reserved: false,
   },
   'stonedlife.net': {
@@ -941,7 +941,7 @@ export const domains = Object.freeze({
     expire_date: '5/22/2022',
     tld: 'net',
     sld_length: 10,
-    redirects: null,
+    redirects: '',
     reserved: false,
   },
   'tobashi.net': {
@@ -950,7 +950,7 @@ export const domains = Object.freeze({
     expire_date: '11/16/2022',
     tld: 'net',
     sld_length: 7,
-    redirects: null,
+    redirects: '',
     reserved: true,
   },
   'tobashi.org': {
@@ -959,7 +959,7 @@ export const domains = Object.freeze({
     expire_date: '11/16/2022',
     tld: 'org',
     sld_length: 7,
-    redirects: null,
+    redirects: '',
     reserved: true,
   },
   'tristanhacia.com': {
@@ -977,7 +977,7 @@ export const domains = Object.freeze({
     expire_date: '9/5/2022',
     tld: 'com',
     sld_length: 9,
-    redirects: null,
+    redirects: '',
     reserved: false,
   },
   'unitegamers.com': {
@@ -986,7 +986,7 @@ export const domains = Object.freeze({
     expire_date: '8/14/2022',
     tld: 'com',
     sld_length: 11,
-    redirects: null,
+    redirects: '',
     reserved: false,
   },
   'usedautopost.com': {
@@ -995,7 +995,7 @@ export const domains = Object.freeze({
     expire_date: '9/30/2022',
     tld: 'com',
     sld_length: 12,
-    redirects: null,
+    redirects: '',
     reserved: false,
   },
   'villagerdaystudio.com': {
@@ -1004,7 +1004,7 @@ export const domains = Object.freeze({
     expire_date: '10/29/2022',
     tld: 'com',
     sld_length: 17,
-    redirects: null,
+    redirects: '',
     reserved: false,
   },
   'villagerdaystudio.net': {
@@ -1013,7 +1013,7 @@ export const domains = Object.freeze({
     expire_date: '10/29/2022',
     tld: 'net',
     sld_length: 17,
-    redirects: null,
+    redirects: '',
     reserved: false,
   },
   'villagerdaystudio.org': {
@@ -1022,7 +1022,7 @@ export const domains = Object.freeze({
     expire_date: '10/29/2022',
     tld: 'org',
     sld_length: 17,
-    redirects: null,
+    redirects: '',
     reserved: false,
   },
   'websitephd.com': {
@@ -1031,7 +1031,7 @@ export const domains = Object.freeze({
     expire_date: '9/22/2022',
     tld: 'com',
     sld_length: 10,
-    redirects: null,
+    redirects: '',
     reserved: false,
   },
   'wiisupplies.com': {
@@ -1040,7 +1040,7 @@ export const domains = Object.freeze({
     expire_date: '12/3/2022',
     tld: 'com',
     sld_length: 11,
-    redirects: null,
+    redirects: '',
     reserved: false,
   },
   'xboxsupplies.com': {
@@ -1049,7 +1049,7 @@ export const domains = Object.freeze({
     expire_date: '12/3/2022',
     tld: 'com',
     sld_length: 12,
-    redirects: null,
+    redirects: '',
     reserved: false,
   },
   'yeahfriends.com': {
@@ -1058,7 +1058,7 @@ export const domains = Object.freeze({
     expire_date: '10/24/2022',
     tld: 'com',
     sld_length: 11,
-    redirects: null,
+    redirects: '',
     reserved: false,
   },
   'zerospaceradio.com': {
@@ -1067,7 +1067,98 @@ export const domains = Object.freeze({
     expire_date: '8/15/2022',
     tld: 'com',
     sld_length: 14,
-    redirects: null,
+    redirects: '',
+    reserved: false,
+  },
+
+  'coffeenation.net': {
+    name: 'coffeenation.net',
+    create_date: '2/27/2021',
+    expire_date: '2/27/2023',
+    tld: 'net',
+    sld_length: 11,
+    redirects: '',
+    reserved: false,
+  },
+  'sacredground.net': {
+    name: 'sacredground.net',
+    create_date: '2/27/2021',
+    expire_date: '2/27/2023',
+    tld: 'net',
+    sld_length: 12,
+    redirects: '',
+    reserved: false,
+  },
+  'armycat.com': {
+    name: 'armycat.com',
+    create_date: '12/11/2021',
+    expire_date: '12/11/2022',
+    tld: 'com',
+    sld_length: 7,
+    redirects: '',
+    reserved: false,
+  },
+  'hackersstore.com': {
+    name: 'hackersstore.com',
+    create_date: '5/9/2018',
+    expire_date: '5/9/2023',
+    tld: 'com',
+    sld_length: 12,
+    redirects: '',
+    reserved: false,
+  },
+  'racelit.com': {
+    name: 'racelit.com',
+    create_date: '2/13/2022',
+    expire_date: '2/13/2023',
+    tld: 'com',
+    sld_length: 7,
+    redirects: '',
+    reserved: false,
+  },
+  'spypeek.com': {
+    name: 'spypeek.com',
+    create_date: '3/20/2021',
+    expire_date: '3/20/2023',
+    tld: 'com',
+    sld_length: 7,
+    redirects: '',
+    reserved: false,
+  },
+  'woweggs.com': {
+    name: 'woweggs.com',
+    create_date: '3/25/2021',
+    expire_date: '3/25/2023',
+    tld: 'com',
+    sld_length: 7,
+    redirects: '',
+    reserved: false,
+  },
+  'xltrash.com': {
+    name: 'xltrash.com',
+    create_date: '3/19/2021',
+    expire_date: '3/19/2023',
+    tld: 'com',
+    sld_length: 7,
+    redirects: '',
+    reserved: false,
+  },
+  'moviesources.com': {
+    name: 'moviesources.com',
+    create_date: '0/00/0000',
+    expire_date: '0/00/0000',
+    tld: 'com',
+    sld_length: 12,
+    redirects: '',
+    reserved: false,
+  },
+  'marvelhistory.com': {
+    name: 'moviesources.com',
+    create_date: '0/00/0000',
+    expire_date: '0/00/0000',
+    tld: 'com',
+    sld_length: 12,
+    redirects: '',
     reserved: false,
   },
 });
